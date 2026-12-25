@@ -1,19 +1,24 @@
-# AI Model Hub Guides
+# AGI1688 Guides
 
-> Practical English guides about AI comic generators, all-in-one AI platforms, Claude models and AI chat for writing, published by AI Model Hub (https://agi1688.com/).
+> Practical English guides about AI comic generators, all-in-one AI platforms, Claude models and AI chat for writing, published by AGI1688 (https://agi1688.com/).
+
+## About & Methodology
+
+- [About AGI1688 Guides](https://seo.agi1688.com/about/): who publishes this site, disclosure and contact
+- [Editorial methodology](https://seo.agi1688.com/methodology/): how sources, prices and updates are verified
 
 ## AI Comic Guides
 
-- [AI Comic Generator — Turn Text Into Comics](https://seo.agi1688.com/ai-comic-generator/): Turn a text idea into a finished comic with an AI comic generator. 500+ AI models, consistent characters and manga or superhero styles. Start free.
-- [AI Comic Book Generator — Script to Book](https://seo.agi1688.com/ai-comic-book-generator/): Turn a script into a full comic book: cover, pages, consistent characters and lettering with an AI comic book generator. 500+ models, free to start.
-- [AI Comic Strip Generator — 4-Panel Strips](https://seo.agi1688.com/ai-comic-strip-generator/): Make 3–6 panel strips from one idea with an AI comic strip generator. Recurring characters, consistent style, export in minutes. Start free, no card.
-- [AI Comic Generator From Text — Text to Panels](https://seo.agi1688.com/ai-comic-generator-from-text/): Paste a story or script and let an AI comic generator from text build panels, characters and dialogue. 500+ AI models, no drawing skills needed.
+- [AI Comic Generator — Turn Text Into Comics](https://seo.agi1688.com/ai-comic-generator/): Turn a text idea into a finished comic with an AI comic generator. 220+ AI models, consistent characters and manga or superhero styles. Start free.
+- [AI Comic Book Generator — Script to Book](https://seo.agi1688.com/ai-comic-book-generator/): Turn a script into a full comic book: cover, pages, consistent characters and lettering with an AI comic book generator. 220+ models, free to start.
+- [AI Comic Strip Generator — 4-Panel Strips](https://seo.agi1688.com/ai-comic-strip-generator/): Make 3–6 panel strips from one idea with an AI comic strip generator. Recurring characters, consistent style, export in minutes. Start free with trial credit.
+- [AI Comic Generator From Text — Text to Panels](https://seo.agi1688.com/ai-comic-generator-from-text/): Paste a story or script and let an AI comic generator from text build panels, characters and dialogue. 220+ AI models, no drawing skills needed.
 
 ## All-in-One Platform & API Guides
 
-- [All in One AI Platform: 500+ Models, One Key](https://seo.agi1688.com/all-in-one-ai-platform/): What an all in one AI platform does, what to compare before paying, and how AI Model Hub unites 500+ models for chat, image, video, voice and agents.
+- [All in One AI Platform: 220+ Models, One Key](https://seo.agi1688.com/all-in-one-ai-platform/): What an all in one AI platform does, what to compare before paying, and how AGI1688 unites 220+ models for chat, image, video, voice and agents.
 - [Best All in One AI Platform: Buyer Guide](https://seo.agi1688.com/best-all-in-one-ai-platform/): How to choose the best all in one AI platform: model breadth, pricing, privacy, quality, automation and team fit, plus a practical buying checklist.
-- [Free AI Model API: One Key for 500+ Models](https://seo.agi1688.com/ai-model-api-pricing/): How a free AI model API works: credits, tokens, limits, tiers and OpenAI-compatible endpoints, plus a production checklist for teams using AI Model Hub.
+- [AI Model API Pricing & Free Trial Credit: One Key for 220+ Models](https://seo.agi1688.com/ai-model-api-pricing/): How a free AI model API works: credits, tokens, limits, tiers and OpenAI-compatible endpoints, plus a production checklist for teams using AGI1688.
 
 ## Claude Model Guides
 
@@ -25,5 +30,5 @@
 
 ## AI Writing Guides
 
-- [AI Chat for Writing: 500+ Models in One App](https://seo.agi1688.com/ai-chat-for-writing/): How to use AI chat for writing: brainstorm, outline, draft and revise with 500+ models in one workspace, plus model picks, prompt tips and FAQ.
+- [AI Chat for Writing: 220+ Models in One App](https://seo.agi1688.com/ai-chat-for-writing/): How to use AI chat for writing: brainstorm, outline, draft and revise with 220+ models in one workspace, plus model picks, prompt tips and FAQ.
 
