@@ -7,8 +7,8 @@
 <meta name="description" content="Claude Opus 5.5 vs Sonnet 5.5: $4/$20 vs $2/$10 per million tokens, latency, context window, coding quality and when to use each model.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://seo.agi1688.com/compare/claude-opus-vs-sonnet/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111827'/%3E%3Ctext x='32' y='45' font-family='Arial,Helvetica,sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EA%3C/text%3E%3C/svg%3E">
-<meta name="theme-color" content="#111827">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234f46e5'/%3E%3Cstop offset='1' stop-color='%230ea5e9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='url(%23g)'/%3E%3Ctext x='32' y='45' font-family='Arial,Helvetica,sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EA%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#080c1c">
 <link rel="alternate" type="application/rss+xml" title="AI Model Hub Guides" href="https://seo.agi1688.com/feed.xml">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Claude Opus vs Sonnet: Price, Speed &amp; Use | AI Model Hub">
@@ -16,24 +16,168 @@
 <meta property="og:url" content="https://seo.agi1688.com/compare/claude-opus-vs-sonnet/">
 <meta property="og:site_name" content="AI Model Hub">
 <style>
-:root{color-scheme:light}
+:root{
+  --bg:#f4f5fa; --surface:#ffffff; --ink:#0b1220; --body:#1e2637; --muted:#5f6b85;
+  --line:#e6e8f1; --brand:#4f46e5; --brand-2:#0ea5e9; --violet:#7c3aed;
+  --hero:#080c1c; --hero-2:#111a3a; --radius:22px;
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
 *{box-sizing:border-box}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;color:#1a1a2e;background:#f6f7fb;line-height:1.7}
-.wrap{max-width:820px;margin:0 auto;padding:32px 20px 64px}
-header.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;font-size:14px}
-header.top a{color:#4f46e5;text-decoration:none;font-weight:600}
-article{background:#fff;border-radius:16px;padding:40px 44px;box-shadow:0 8px 30px rgba(30,30,80,.06)}
-h1{font-size:34px;line-height:1.25;margin:0 0 18px;letter-spacing:-.3px}
-h2{font-size:24px;margin:34px 0 12px;padding-top:8px}
-h3{font-size:18px;margin:22px 0 8px}
-p{margin:0 0 14px}
-ul,ol{margin:0 0 16px;padding-left:24px}
-li{margin:6px 0}
-a{color:#4f46e5}
-strong{color:#111827}
-.cta{margin:28px 0 8px;padding:18px 22px;background:#eef2ff;border-left:4px solid #4f46e5;border-radius:8px;font-size:15px}
-footer{margin-top:24px;color:#6b7280;font-size:13px;text-align:center}
-@media(max-width:640px){article{padding:26px 20px}h1{font-size:27px}h2{font-size:21px}.wrap{padding:18px 12px 40px}}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:var(--font);color:var(--body);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
+
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.7) blur(14px);-webkit-backdrop-filter:saturate(1.7) blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:26px;padding:12px 22px}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}
+.brand:hover{text-decoration:none}
+.logo{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-weight:800;font-size:16px;letter-spacing:-.02em;box-shadow:0 6px 16px -6px rgba(79,70,229,.65)}
+.brand-text{font-weight:750;font-size:15.5px;letter-spacing:-.01em;display:flex;align-items:baseline;gap:6px}
+.brand-text em{font-style:normal;font-weight:600;color:var(--muted);font-size:14px}
+.navlinks{display:flex;gap:4px;margin-left:auto}
+.navlinks a{color:var(--muted);font-size:14px;font-weight:600;padding:7px 12px;border-radius:10px}
+.navlinks a:hover{color:var(--ink);background:#eef0f7;text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:11px 18px;font-size:14.5px;font-weight:700;border:1px solid transparent;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;white-space:nowrap}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 12px 24px -12px rgba(79,70,229,.85)}
+.btn-primary:hover{box-shadow:0 16px 28px -12px rgba(79,70,229,.9)}
+.btn-orange{background:linear-gradient(135deg,#fb923c,#ea580c);color:#fff;box-shadow:0 12px 24px -12px rgba(234,88,12,.9)}
+.btn-orange:hover{box-shadow:0 16px 30px -12px rgba(234,88,12,.95);filter:brightness(1.04)}
+.btn-light{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-light:hover{background:#f7f8fc}
+.btn-glass{background:rgba(255,255,255,.1);color:#e8ecff;border-color:rgba(255,255,255,.2);backdrop-filter:blur(8px)}
+.btn-glass:hover{background:rgba(255,255,255,.18)}
+.nav .btn{padding:9px 14px;font-size:13.5px}
+.nav .btn-ghost{display:none}
+@media(min-width:1000px){.nav .btn-ghost{display:inline-flex}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;color:#e8ecff;padding:52px 22px 92px;
+  background:
+    radial-gradient(1000px 420px at 8% -20%,rgba(99,102,241,.62),transparent 60%),
+    radial-gradient(820px 340px at 92% -10%,rgba(14,165,233,.45),transparent 60%),
+    radial-gradient(700px 420px at 60% 120%,rgba(124,58,237,.35),transparent 60%),
+    linear-gradient(160deg,#080c1c 0%,#101736 55%,#0b1028 100%)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
+  background-size:44px 44px;mask-image:linear-gradient(180deg,rgba(0,0,0,.55),transparent 72%)}
+.hero-inner{position:relative;z-index:1;max-width:920px;margin:0 auto}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13.5px;color:#9aa7c7;margin:0 0 20px}
+.crumbs a{color:#c7d2f0}
+.crumbs a:hover{color:#fff}
+.crumbs .sep{opacity:.55}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:5px 13px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#c7d2ff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:#22d3ee;box-shadow:0 0 12px #22d3ee}
+.hero h1{font-size:clamp(30px,4.6vw,46px);line-height:1.14;letter-spacing:-.025em;margin:16px 0 16px;font-weight:800;
+  background:linear-gradient(180deg,#fff 20%,#c9d4ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lede{font-size:18px;line-height:1.6;color:#b6c2e2;max-width:760px;margin:0 0 26px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;color:#9aa7c7;font-size:14px}
+.meta .dot{opacity:.45}
+.meta strong{color:#e8ecff;font-weight:650}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12)}
+.stat{display:flex;flex-direction:column;gap:2px}
+.stat b{font-size:26px;line-height:1.1;font-weight:800;letter-spacing:-.02em;color:#fff}
+.stat span{font-size:13px;color:#93a0c4;letter-spacing:.01em}
+
+/* ---------- article sheet ---------- */
+.sheet{position:relative;z-index:2;max-width:920px;margin:-54px auto 0;background:var(--surface);border:1px solid rgba(255,255,255,.7);
+  border-radius:var(--radius);box-shadow:0 30px 70px -34px rgba(10,16,40,.45),0 2px 6px rgba(10,16,40,.05);padding:38px 48px 46px}
+.article-body{font-size:16.8px;line-height:1.78;color:var(--body)}
+.article-body h1{display:none}
+.article-body h2{font-size:25px;line-height:1.28;letter-spacing:-.015em;color:var(--ink);margin:40px 0 14px;padding-top:22px;border-top:1px solid var(--line);font-weight:780}
+.article-body h2:first-of-type{border-top:0;padding-top:0;margin-top:6px}
+.article-body h3{font-size:19px;line-height:1.35;color:var(--ink);margin:28px 0 10px;font-weight:730}
+.article-body p{margin:0 0 15px}
+.article-body ul,.article-body ol{margin:0 0 18px;padding-left:22px}
+.article-body li{margin:7px 0}
+.article-body li::marker{color:#8b93b8}
+.article-body strong{color:#0b1220;font-weight:750}
+.article-body a{color:var(--brand);font-weight:600;text-decoration:underline;text-decoration-color:rgba(79,70,229,.35);text-underline-offset:3px}
+.article-body a:hover{text-decoration-color:var(--brand)}
+
+/* ---------- toc ---------- */
+.toc{background:linear-gradient(180deg,#f8f9ff,#f4f6ff);border:1px solid #e3e7fa;border-radius:16px;padding:16px 20px 14px;margin:0 0 30px}
+.toc summary{cursor:pointer;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#5b5bd6;list-style:none}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary::after{content:"＋";float:right;font-weight:600;color:#8b93b8}
+.toc[open] summary::after{content:"－"}
+.toc ol{margin:10px 0 2px;padding-left:0;list-style:none;columns:2;column-gap:26px}
+.toc li{margin:5px 0;break-inside:avoid;font-size:14.5px;line-height:1.45}
+.toc a{color:#3b3f6b;font-weight:600}
+.toc a:hover{color:var(--brand)}
+@media(max-width:640px){.toc ol{columns:1}}
+
+/* ---------- cta banner ---------- */
+.cta-banner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin:44px 0 0;padding:26px 28px;border-radius:18px;color:#e8ecff;
+  background:radial-gradient(600px 220px at 0% 0%,rgba(99,102,241,.55),transparent 65%),radial-gradient(520px 220px at 100% 100%,rgba(14,165,233,.4),transparent 60%),linear-gradient(150deg,#0b1028,#111a3a)}
+.cta-banner strong{display:block;font-size:19px;line-height:1.35;color:#fff;letter-spacing:-.01em}
+.cta-banner p{margin:6px 0 0;color:#a9b6da;font-size:14.5px}
+
+/* ---------- related ---------- */
+.related{margin:46px 0 0;padding-top:30px;border-top:1px solid var(--line)}
+.related h2{font-size:21px;letter-spacing:-.01em;color:var(--ink);margin:0 0 18px;font-weight:780}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.rcard{display:flex;flex-direction:column;gap:8px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:#fff;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;color:inherit;text-decoration:none}
+.rcard:hover{text-decoration:none;transform:translateY(-2px);border-color:#cdd2f5;box-shadow:0 16px 30px -20px rgba(30,41,90,.4)}
+.rtag{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}
+.rcard h3{margin:0;font-size:16.5px;line-height:1.4;color:var(--ink);font-weight:720}
+.rcard p{margin:0;font-size:14px;line-height:1.55;color:var(--muted)}
+.rmore{margin-top:auto;padding-top:6px;font-size:13.5px;font-weight:700;color:var(--brand)}
+
+/* ---------- home ---------- */
+.home-hero{padding:64px 22px 104px}
+.home-hero h1{font-size:clamp(34px,5.6vw,58px);margin:18px 0 18px}
+.home-hero .lede{font-size:19.5px;max-width:720px}
+.topic{max-width:1120px;margin:56px auto 0;padding:0 22px}
+.topic-head{margin-bottom:20px}
+.topic-head h2{font-size:26px;letter-spacing:-.02em;color:var(--ink);margin:0;font-weight:800}
+.topic-head p{margin:6px 0 0;color:var(--muted);font-size:15.5px;max-width:680px}
+.home-cards{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px 24px 20px;border:1px solid var(--line);border-radius:18px;background:#fff;color:inherit;text-decoration:none;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.card:hover{text-decoration:none;transform:translateY(-3px);border-color:#cfd3f4;box-shadow:0 24px 44px -26px rgba(30,41,90,.45)}
+.card .tag{align-self:flex-start;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--brand);background:#eef0ff;border:1px solid #e0e4ff;border-radius:999px;padding:4px 10px}
+.card h3{margin:2px 0 0;font-size:19px;line-height:1.32;letter-spacing:-.012em;color:var(--ink);font-weight:750}
+.card p{margin:0;font-size:14.8px;line-height:1.6;color:var(--muted)}
+.card .more{margin-top:auto;padding-top:8px;font-size:14px;font-weight:700;color:var(--brand)}
+
+/* ---------- footer ---------- */
+.site-footer{margin-top:72px;background:#070b18;color:#93a0c4;padding:44px 22px 34px}
+.foot{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:34px;justify-content:space-between}
+.foot-brand{max-width:360px}
+.foot-brand .brand-text{color:#fff}
+.foot-brand p{margin:12px 0 0;font-size:14px;line-height:1.65;color:#8f9cbe}
+.foot-cols{display:flex;flex-wrap:wrap;gap:54px}
+.foot-col h4{margin:0 0 10px;font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:#c7d2f0}
+.foot-col a{display:block;color:#93a0c4;font-size:14px;padding:3px 0}
+.foot-col a:hover{color:#fff;text-decoration:none}
+.foot-bottom{max-width:1120px;margin:34px auto 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.09);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:13px;color:#7c88a8}
+
+/* ---------- 404 ---------- */
+.nf{max-width:720px;margin:60px auto;padding:0 22px}
+.nf .sheet{margin:0;padding:40px 44px}
+.nf h1{font-size:34px;margin:0 0 10px;color:var(--ink);letter-spacing:-.02em}
+.nf p{color:var(--muted)}
+
+/* ---------- responsive ---------- */
+@media(max-width:760px){
+  .nav{gap:12px;padding:10px 14px}
+  .navlinks{display:none}
+  .brand-text em{display:none}
+  .hero{padding:38px 16px 84px}
+  .sheet{margin:-48px 12px 0;padding:26px 20px 30px;border-radius:18px}
+  .article-body{font-size:16.2px}
+  .article-body h2{font-size:22px}
+  .home-hero{padding:44px 16px 92px}
+  .topic{padding:0 16px;margin-top:40px}
+  .cta-banner{padding:22px 20px}
+  .site-footer{margin-top:52px;padding:34px 16px 26px}
+  .foot-cols{gap:30px}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -126,43 +270,47 @@ footer{margin-top:24px;color:#6b7280;font-size:13px;text-align:center}
 }
 </script>
 </head>
-<body>
-<div class="wrap">
-<header class="top"><a href="https://agi1688.com/">AI Model Hub</a><a href="/">Guides</a><a href="https://agi1688.com/">Open AI Model Hub →</a></header>
-<article>
-<nav class="crumbs" aria-label="Breadcrumb" style="font-size:14px;color:#6b7280;margin:0 0 18px"><a href="/">Guides</a> › <a href="/#claude">Claude Model Guides</a> › <span>Claude Opus vs Sonnet: Price, Speed &amp; Use</span></nav>
+<body class="page-article">
+<header class="site-header"><div class="nav"><a class="brand" href="/"><span class="logo">A</span><span class="brand-text">AI Model Hub <em>Guides</em></span></a><nav class="navlinks" aria-label="Topics"><a href="/#comic">Comics</a><a href="/#platform">Platforms</a><a href="/#claude">Claude</a><a href="/#writing">Writing</a></nav><a class="btn btn-orange" href="https://agi1688.com/">Open AI Model Hub ↗</a></div></header>
+<section class="hero"><div class="hero-inner">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Guides</a><span class="sep">›</span><a href="/#claude">Claude Model Guides</a><span class="sep">›</span><span>Claude Opus vs Sonnet: Price, Speed &amp; Use</span></nav>
+<span class="eyebrow">Claude Model Guides</span>
 <h1>Claude Opus vs Sonnet: Price, Speed and the Best Use for Each Model</h1>
-<p>In short, the <strong>Claude Opus vs Sonnet</strong> decision comes down to how much reasoning your task needs: Claude Opus 5.5 costs $4 per million input tokens and $20 per million output tokens for long-running agentic coding and knowledge work, while Claude Sonnet 5.5 costs $2 input and $10 output per million tokens and offers the best combination of speed and intelligence. Both models share a 1M token context window and 128K max output. This comparison uses Anthropic's Claude Platform Docs accessed December 25, 2026, so you can choose without guessing.</p>
-<h2>Quick Answer: Which One Should You Pick?</h2>
+<div class="meta"><span>By <strong>AI Model Hub</strong></span><span class="dot">·</span><span>Published Dec 25, 2026</span><span class="dot">·</span><span>8 min read</span></div>
+</div></section>
+<main class="sheet">
+<details class="toc" open><summary>On this page</summary><ol><li><a href="#quick-answer-which-one-should-you-pick">Quick Answer: Which One Should You Pick?</a></li><li><a href="#price-difference-is-opus-worth-twice-the-cost">Price Difference: Is Opus Worth Twice the Cost?</a></li><li><a href="#latency-fast-vs-moderate">Latency: Fast vs Moderate</a></li><li><a href="#reasoning-and-coding-where-opus-leads">Reasoning and Coding: Where Opus Leads</a></li><li><a href="#context-output-and-accuracy">Context, Output and Accuracy</a></li><li><a href="#what-about-older-opus-and-sonnet-versions">What About Older Opus and Sonnet Versions?</a></li><li><a href="#use-cases-when-to-choose-each-model">Use Cases: When to Choose Each Model</a></li><li><a href="#a-practical-routing-strategy">A Practical Routing Strategy</a></li><li><a href="#how-to-test-opus-vs-sonnet-on-your-workload">How to Test Opus vs Sonnet on Your Workload</a></li><li><a href="#frequently-asked-questions">Frequently Asked Questions</a></li></ol></details>
+<div class="article-body"><p>In short, the <strong>Claude Opus vs Sonnet</strong> decision comes down to how much reasoning your task needs: Claude Opus 5.5 costs $4 per million input tokens and $20 per million output tokens for long-running agentic coding and knowledge work, while Claude Sonnet 5.5 costs $2 input and $10 output per million tokens and offers the best combination of speed and intelligence. Both models share a 1M token context window and 128K max output. This comparison uses Anthropic's Claude Platform Docs accessed December 25, 2026, so you can choose without guessing.</p>
+<h2 id="quick-answer-which-one-should-you-pick">Quick Answer: Which One Should You Pick?</h2>
 <p>Anthropic recommends starting with Claude Opus 5.5 for most workloads when you are unsure. In practice, Sonnet 5.5 is the better everyday <strong>workhorse</strong> for interactive writing, routine generation and coding assistance, while Opus 5.5 is the <strong>default</strong> choice when a request needs deeper reasoning, long agent runs or complex code changes. Many teams use Sonnet for the majority of requests and route only the difficult ones to Opus.</p>
 <p>| Feature | Claude Opus 5.5 | Claude Sonnet 5.5 | |---|---|---| | Best for | Long-running agentic coding and knowledge work | Best combination of speed and intelligence | | Input price | $4 per million tokens | $2 per million tokens | | Output price | $20 per million tokens | $10 per million tokens | | Latency | Moderate | Fast | | Context window | 1M tokens | 1M tokens | | Max output | 128K tokens | 128K tokens | | Knowledge cutoff | June 2026 | June 2026 | | API ID | `claude-opus-5-5` | `claude-sonnet-5-5` |</p>
-<h2>Price Difference: Is Opus Worth Twice the Cost?</h2>
+<h2 id="price-difference-is-opus-worth-twice-the-cost">Price Difference: Is Opus Worth Twice the Cost?</h2>
 <p>The official <strong>pricing</strong> makes the difference clear: Opus 5.5 costs roughly double what Sonnet 5.5 costs on both input and output. For one million input tokens and one million output tokens, Opus 5.5 would cost $24 and Sonnet 5.5 would cost $12. Opus 5.5 is also available at higher reasoning effort if your evaluation shows it is needed; such requests may consume more tokens, so compare the real cost per accepted answer rather than list price alone.</p>
 <p>For a small company processing high-volume requests, the price difference matters. A cheaper model that passes quality checks lets you serve more users for the same budget. For coding tasks where an error costs hours of engineer time, paying for the stronger model is generally justified — especially when only the hard cases are sent to it.</p>
-<h2>Latency: Fast vs Moderate</h2>
+<h2 id="latency-fast-vs-moderate">Latency: Fast vs Moderate</h2>
 <p>Anthropic lists latency as moderate for Claude Opus 5.5 and fast for Claude Sonnet 5.5. For chat interfaces, autocomplete-style writing tools and customer support replies, Sonnet's faster response improves the experience. For background jobs — long coding sessions, document analysis, multi-step agents — moderate latency is acceptable because the user is not waiting on every token.</p>
 <p>If you expose an assistant to customers, consider a routing layer: Sonnet 5.5 handles routine questions and FAQ, while complex requests are escalated to Opus 5.5. This pattern keeps latency low for the common case and quality high for difficult ones.</p>
-<h2>Reasoning and Coding: Where Opus Leads</h2>
+<h2 id="reasoning-and-coding-where-opus-leads">Reasoning and Coding: Where Opus Leads</h2>
 <p>Claude Opus 5.5 is positioned for long-running agentic coding and knowledge work. That means tasks that span many steps: reading a repository, planning a change, editing multiple files and checking the result. The model's <strong>reasoning</strong> is adaptive and always on, with a medium default effort, so it spends more thought on hard problems.</p>
 <p>Sonnet 5.5 is no slouch at coding either. It offers fast, high-quality generation for everyday programming questions, test writing and refactoring suggestions. The difference between the two shows up in long chains of reasoning and on tasks that require careful <strong>reading</strong> of large documents. In those cases, Opus 5.5 typically needs less back-and-forth correction, which can offset its higher price.</p>
-<h2>Context, Output and Accuracy</h2>
+<h2 id="context-output-and-accuracy">Context, Output and Accuracy</h2>
 <p>Both current models offer a 1M token context window and 128K max output, so there is no context disadvantage when choosing Sonnet 5.5. Both also support text and image input, vision and tool use, with a reliable knowledge cutoff of June 2026. The difference is in output quality on complex tasks, not in how much text they can accept.</p>
 <p>For <strong>document</strong> analysis, testing both models on a sample of real files is the honest <strong>measure</strong> of <strong>accuracy</strong>. If Sonnet 5.5 reaches your quality bar, use it; if Opus 5.5 produces fewer errors on hard cases, route those cases to Opus. Keep a fixed set of <strong>prompts</strong> and compare outputs side by side.</p>
-<h2>What About Older Opus and Sonnet Versions?</h2>
+<h2 id="what-about-older-opus-and-sonnet-versions">What About Older Opus and Sonnet Versions?</h2>
 <p>The documentation still lists earlier models. Claude Opus 5, Opus 4.8, Opus 4.7 and Opus 4.6 cost $5 input and $25 output per million tokens with 1M <strong>context</strong>; Claude Opus 4.5 costs $5/$25 with a 200K context window. Claude Sonnet 5 costs $2/$10 with 1M context, while Claude Sonnet 4.6 costs $3/$15. Compared with these versions, Opus 5.5 is cheaper than Opus 5 while adding current features, and Sonnet 5.5 matches Sonnet 5's price.</p>
 <p>If you are still on an older model, compare it against the current equivalent on your own workload before migrating. A company running legacy pipelines should also check retirement dates (listed no sooner than September 2027 for the current Opus and Sonnet models) and plan upgrades accordingly. A different pricing tier may also apply to promotional or regional offers, so confirm what is available on the official pricing page before switching.</p>
-<h2>Use Cases: When to Choose Each Model</h2>
+<h2 id="use-cases-when-to-choose-each-model">Use Cases: When to Choose Each Model</h2>
 <h3>Choose Claude Opus 5.5 When</h3>
 <ul><li>The task requires long-horizon agentic <strong>coding</strong> across multiple files.</li><li>You need careful reasoning on complex <strong>knowledge</strong> work, research or planning.</li><li>Output <strong>quality</strong> matters more than response speed.</li><li>You are willing to pay roughly twice the token price for fewer errors.</li></ul>
 <h3>Choose Claude Sonnet 5.5 When</h3>
 <ul><li>You need fast responses for chat, <strong>writing</strong> or coding assistance.</li><li>You process <strong>high-volume</strong> requests and want the best quality per dollar.</li><li>The task is routine generation, summarisation or simple <strong>classification</strong>.</li><li>You want a strong <strong>standard</strong> model that handles most requests without escalation.</li></ul>
-<h2>A Practical Routing Strategy</h2>
+<h2 id="a-practical-routing-strategy">A Practical Routing Strategy</h2>
 <p>Start every request on Sonnet 5.5. Monitor output quality with automatic checks (for example, asking the model to cite sources or pass a rubric). Escalate failures and complex tasks to Opus 5.5. This approach uses each model where it shines: Sonnet for speed and volume, Opus for difficulty. Track <strong>tokens</strong> and cost per accepted answer to keep the balance healthy.</p>
 <p>Some teams go further and add Haiku 5.5 for <strong>extraction</strong> and <strong>routing</strong> of requests before generation begins. A simple pipeline — Haiku classifies, Sonnet writes, Opus reviews hard cases — is cheap, fast and often nearly as accurate as sending everything to the largest model. Haiku 5.5 is the cheapest model in the lineup, so it is a good fit for classification and extraction at scale. A different team might prefer a premium model for every step; compared with that approach, routing generally reduces cost while keeping a standard of quality that most content teams find acceptable.</p>
-<h2>How to Test Opus vs Sonnet on Your Workload</h2>
+<h2 id="how-to-test-opus-vs-sonnet-on-your-workload">How to Test Opus vs Sonnet on Your Workload</h2>
 <ol><li>Build a test set of 30 to 50 real tasks with expected outcomes.</li><li>Run each prompt against both models with identical settings.</li><li>Record accuracy, editing effort, time to completion and token usage.</li><li>Calculate cost per success using the published <strong>pricing</strong> and your measured usage.</li><li>Consider caching repeated system prompts and batching non-urgent work.</li><li>Review the results and set a threshold that determines when to escalate.</li></ol>
 <p>Avoid deciding from marketing comparisons alone. Your task mix determines the answer: a team doing simple content work may never need Opus, while an engineering team on complex codebases may find Opus saves more time than its price premium costs.</p>
-<h2>Frequently Asked Questions</h2>
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
 <h3>Is Claude Opus 5.5 better than Claude Sonnet 5.5?</h3>
 <p>Opus 5.5 is positioned for long-running agentic coding and knowledge work and is the recommended default for most workloads when unsure. Sonnet 5.5 offers the best combination of speed and intelligence at half the price; for routine work it is often the smarter choice.</p>
 <h3>How much more expensive is Opus than Sonnet?</h3>
@@ -177,15 +325,10 @@ footer{margin-top:24px;color:#6b7280;font-size:13px;text-align:center}
 <p>Both are capable. Sonnet 5.5 is an excellent workhorse for everyday coding support, while Opus 5.5 targets long-running agentic coding where multi-step reasoning matters. Test on your codebase to decide where the improvement justifies the price.</p>
 <h3>Do prices include caching or batch discounts?</h3>
 <p>The prices above are list prices per million tokens. The official pricing page explains options such as prompt caching and batch processing, which can reduce effective cost. Account for them when you compare real spend between the two models.</p>
-<p>All rights reserved © AI Model Hub. Prices, latency and capabilities follow Anthropic's Claude Platform Docs models overview (accessed December 25, 2026) and may change. For a broader view, read our <a href="/claude-model-comparison/">Claude model comparison</a> and <a href="/best-claude-model/">best Claude model</a> guides, or check <a href="/compare/claude-sonnet-vs-haiku/">Sonnet vs Haiku</a>. Visit https://agi1688.com/ to explore AI Model Hub.</p>
-<aside class="related" aria-label="Related guides" style="margin:36px 0 8px;padding:18px 20px;border:1px solid #e5e7eb;border-radius:12px;background:#fafafa"><h2 style="margin:0 0 10px;font-size:19px">Related guides</h2><ul style="margin:0;padding-left:18px"><li style="margin:8px 0"><a href="/best-claude-model/">Best Claude Model 2026: Fable, Opus, Sonnet</a> — <span style="color:#6b7280">Which Claude model is best in 2026? Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5 compared by price and task.</span></li>
-<li style="margin:8px 0"><a href="/claude-model-comparison/">Claude Model Comparison 2026: Prices &amp; Specs</a> — <span style="color:#6b7280">Full Claude model comparison: prices, context windows, latency, legacy models and how to choose.</span></li>
-<li style="margin:8px 0"><a href="/compare/claude-sonnet-vs-haiku/">Claude Sonnet vs Haiku: Which Fits Your Task?</a> — <span style="color:#6b7280">Claude Sonnet 5.5 vs Haiku 5.5: quality, speed and cost, plus a routing strategy.</span></li>
-<li style="margin:8px 0"><a href="/compare/claude-fable-vs-opus/">Claude Fable vs Opus: Reasoning or Value?</a> — <span style="color:#6b7280">Claude Fable 5.2 vs Opus 5.5: when the premium reasoning tier is worth double the price.</span></li>
-<li style="margin:8px 0"><a href="/ai-comic-generator/">AI Comic Generator — Turn Text Into Comics</a> — <span style="color:#6b7280">Turn a text idea into a finished multi-panel comic — prompts, characters, styles and FAQ.</span></li>
-<li style="margin:8px 0"><a href="/ai-comic-book-generator/">AI Comic Book Generator — Script to Book</a> — <span style="color:#6b7280">Plan and produce a full comic book from a script: chapters, cover, credits and export.</span></li></ul></aside>
-</article>
-<footer>AI Model Hub · 500+ AI models in one platform · <a href="https://agi1688.com/">agi1688.com</a></footer>
-</div>
+<p>All rights reserved © AI Model Hub. Prices, latency and capabilities follow Anthropic's Claude Platform Docs models overview (accessed December 25, 2026) and may change. For a broader view, read our <a href="/claude-model-comparison/">Claude model comparison</a> and <a href="/best-claude-model/">best Claude model</a> guides, or check <a href="/compare/claude-sonnet-vs-haiku/">Sonnet vs Haiku</a>. Visit https://agi1688.com/ to explore AI Model Hub.</p></div>
+<aside class="cta-banner"><div><strong>Ready to try 500+ AI models in one place?</strong><p>Chat, image, video, music, TTS voice, comics and agents — one account, one unified open API.</p></div><a class="btn btn-orange" href="https://agi1688.com/">Open AI Model Hub →</a></aside>
+<aside class="related" aria-label="Related guides"><h2>Related guides</h2><div class="cards"><a class="rcard" href="/best-claude-model/"><span class="rtag">Claude</span><h3>Best Claude Model 2026: Fable, Opus, Sonnet</h3><p>Which Claude model is best in 2026? Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5 compared by price and task.</p><span class="rmore">Read guide →</span></a><a class="rcard" href="/claude-model-comparison/"><span class="rtag">Claude</span><h3>Claude Model Comparison 2026: Prices &amp; Specs</h3><p>Full Claude model comparison: prices, context windows, latency, legacy models and how to choose.</p><span class="rmore">Read guide →</span></a><a class="rcard" href="/compare/claude-sonnet-vs-haiku/"><span class="rtag">Claude</span><h3>Claude Sonnet vs Haiku: Which Fits Your Task?</h3><p>Claude Sonnet 5.5 vs Haiku 5.5: quality, speed and cost, plus a routing strategy.</p><span class="rmore">Read guide →</span></a><a class="rcard" href="/compare/claude-fable-vs-opus/"><span class="rtag">Claude</span><h3>Claude Fable vs Opus: Reasoning or Value?</h3><p>Claude Fable 5.2 vs Opus 5.5: when the premium reasoning tier is worth double the price.</p><span class="rmore">Read guide →</span></a><a class="rcard" href="/ai-comic-generator/"><span class="rtag">Comics</span><h3>AI Comic Generator — Turn Text Into Comics</h3><p>Turn a text idea into a finished multi-panel comic — prompts, characters, styles and FAQ.</p><span class="rmore">Read guide →</span></a><a class="rcard" href="/ai-comic-book-generator/"><span class="rtag">Comics</span><h3>AI Comic Book Generator — Script to Book</h3><p>Plan and produce a full comic book from a script: chapters, cover, credits and export.</p><span class="rmore">Read guide →</span></a></div></aside>
+</main>
+<footer class="site-footer"><div class="foot"><div class="foot-brand"><a class="brand" href="/"><span class="logo">A</span><span class="brand-text">AI Model Hub <em>Guides</em></span></a><p>Practical, fact-checked guides for creating with AI — comics, platforms, Claude models and writing workflows.</p></div><div class="foot-cols"><div class="foot-col"><h4>Topics</h4><a href="/#comic">AI Comic Guides</a><a href="/#platform">All-in-One Platform &amp; API Guides</a><a href="/#claude">Claude Model Guides</a><a href="/#writing">AI Writing Guides</a></div><div class="foot-col"><h4>Platform</h4><a href="https://agi1688.com/">AI Model Hub home</a><a href="https://agi1688.com/#models">Models</a><a href="/llms.txt">llms.txt</a><a href="/feed.xml">RSS feed</a></div></div></div><div class="foot-bottom"><span>© 2026 AI Model Hub</span><span>500+ AI models in one platform · <a href="https://agi1688.com/" style="color:#c7d2f0">agi1688.com</a></span></div></footer>
 </body>
 </html>
