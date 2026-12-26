@@ -7,6 +7,14 @@
 - [About AGI1688 Guides](https://seo.agi1688.com/about/): who publishes this site, disclosure and contact
 - [Editorial methodology](https://seo.agi1688.com/methodology/): how sources, prices and updates are verified
 
+## API Pricing & Comparisons
+
+- [Kling API Pricing on AGI1688](https://seo.agi1688.com/pricing/kling-api/): Kling per-second, per-generation and image prices in USD (Dec 26, 2026 snapshot)
+- [Seedance API Pricing on AGI1688](https://seo.agi1688.com/pricing/seedance-api/): Seedance 2.0/2.5/2.6 per-second, per-generation and token prices with 5-second costs
+- [AI Video API Pricing Comparison](https://seo.agi1688.com/pricing/ai-video-api/): 93 video models on AGI1688 compared by price, billing mode and vendor
+- [OpenRouter Alternative Comparison](https://seo.agi1688.com/compare/openrouter-alternative/): unified AI API platforms compared across modalities, protocols and pricing
+- [AGI1688 Model Catalogue](https://seo.agi1688.com/models/): all 220 enabled models with model IDs, vendors and from-prices
+
 ## AI Comic Guides
 
 - [AI Comic Generator — Turn Text Into Comics](https://seo.agi1688.com/ai-comic-generator/): Turn a text idea into a finished comic with an AI comic generator. 220+ AI models, consistent characters and manga or superhero styles. Start free.

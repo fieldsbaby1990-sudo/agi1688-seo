@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kling API Pricing on AGI1688: Per-Second &amp; Per-Generation Rates (USD, Dec 2026) | AGI1688</title>
+<meta name="description" content="Kling API pricing on AGI1688 as of Dec 26, 2026: Kling V4.5 Preview from $0.491/s, V4 Flash from $0.6696/s, V4 Video from $1.0639/s, V3 Video $3.3465–$4.0176 per generation, Kling Image 4.0 $0.5059. Full 14-model table.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://seo.agi1688.com/pricing/kling-api/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234f46e5'/%3E%3Cstop offset='1' stop-color='%230ea5e9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='url(%23g)'/%3E%3Ctext x='32' y='45' font-family='Arial,Helvetica,sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EA%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#080c1c">
+<link rel="alternate" type="application/rss+xml" title="AGI1688 Guides" href="https://seo.agi1688.com/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kling API Pricing on AGI1688: Per-Second &amp; Per-Generation Rates (USD, Dec 2026) | AGI1688">
+<meta property="og:description" content="Kling API pricing on AGI1688 as of Dec 26, 2026: Kling V4.5 Preview from $0.491/s, V4 Flash from $0.6696/s, V4 Video from $1.0639/s, V3 Video $3.3465–$4.0176 per generation, Kling Image 4.0 $0.5059. Full 14-model table.">
+<meta property="og:url" content="https://seo.agi1688.com/pricing/kling-api/">
+<meta property="og:site_name" content="AGI1688">
+<meta property="og:image" content="https://tos.lingkeai.vip/yonghu/2026.12/14/20261214154415_bd926b49afe22c6628e4.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --bg:#f4f5fa; --surface:#ffffff; --ink:#0b1220; --body:#1e2637; --muted:#5f6b85;
+  --line:#e6e8f1; --brand:#4f46e5; --brand-2:#0ea5e9; --violet:#7c3aed;
+  --hero:#080c1c; --hero-2:#111a3a; --radius:22px;
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:var(--font);color:var(--body);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%;height:auto}
+
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.7) blur(14px);-webkit-backdrop-filter:saturate(1.7) blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:26px;padding:12px 22px}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}
+.brand:hover{text-decoration:none}
+.logo{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-weight:800;font-size:16px;letter-spacing:-.02em;box-shadow:0 6px 16px -6px rgba(79,70,229,.65)}
+.brand-text{font-weight:750;font-size:15.5px;letter-spacing:-.01em;display:flex;align-items:baseline;gap:6px}
+.brand-text em{font-style:normal;font-weight:600;color:var(--muted);font-size:14px}
+.navlinks{display:flex;gap:4px;margin-left:auto}
+.navlinks a{color:var(--muted);font-size:14px;font-weight:600;padding:7px 12px;border-radius:10px}
+.navlinks a:hover{color:var(--ink);background:#eef0f7;text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:12px;padding:11px 18px;font-size:14.5px;font-weight:700;border:1px solid transparent;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;white-space:nowrap}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 12px 24px -12px rgba(79,70,229,.85)}
+.btn-primary:hover{box-shadow:0 16px 28px -12px rgba(79,70,229,.9)}
+.btn-orange{background:linear-gradient(135deg,#fb923c,#ea580c);color:#fff;box-shadow:0 12px 24px -12px rgba(234,88,12,.9)}
+.btn-orange:hover{box-shadow:0 16px 30px -12px rgba(234,88,12,.95);filter:brightness(1.04)}
+.btn-light{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-light:hover{background:#f7f8fc}
+.btn-glass{background:rgba(255,255,255,.1);color:#e8ecff;border-color:rgba(255,255,255,.2);backdrop-filter:blur(8px)}
+.btn-glass:hover{background:rgba(255,255,255,.18)}
+.nav .btn{padding:9px 14px;font-size:13.5px}
+.nav .btn-ghost{display:none}
+@media(min-width:1000px){.nav .btn-ghost{display:inline-flex}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;color:#e8ecff;padding:52px 22px 92px;
+  background:
+    radial-gradient(1000px 420px at 8% -20%,rgba(99,102,241,.62),transparent 60%),
+    radial-gradient(820px 340px at 92% -10%,rgba(14,165,233,.45),transparent 60%),
+    radial-gradient(700px 420px at 60% 120%,rgba(124,58,237,.35),transparent 60%),
+    linear-gradient(160deg,#080c1c 0%,#101736 55%,#0b1028 100%)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
+  background-size:44px 44px;mask-image:linear-gradient(180deg,rgba(0,0,0,.55),transparent 72%)}
+.hero-inner{position:relative;z-index:1;max-width:920px;margin:0 auto}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13.5px;color:#9aa7c7;margin:0 0 20px}
+.crumbs a{color:#c7d2f0}
+.crumbs a:hover{color:#fff}
+.crumbs .sep{opacity:.55}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:5px 13px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#c7d2ff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16)}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:#22d3ee;box-shadow:0 0 12px #22d3ee}
+.hero h1{font-size:clamp(30px,4.6vw,46px);line-height:1.14;letter-spacing:-.025em;margin:16px 0 16px;font-weight:800;
+  background:linear-gradient(180deg,#fff 20%,#c9d4ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lede{font-size:18px;line-height:1.6;color:#b6c2e2;max-width:760px;margin:0 0 26px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;color:#9aa7c7;font-size:14px}
+.meta .dot{opacity:.45}
+.meta strong{color:#e8ecff;font-weight:650}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12)}
+.stat{display:flex;flex-direction:column;gap:2px}
+.stat b{font-size:26px;line-height:1.1;font-weight:800;letter-spacing:-.02em;color:#fff}
+.stat span{font-size:13px;color:#93a0c4;letter-spacing:.01em}
+
+/* ---------- article sheet ---------- */
+.sheet{position:relative;z-index:2;max-width:920px;margin:-54px auto 0;background:var(--surface);border:1px solid rgba(255,255,255,.7);
+  border-radius:var(--radius);box-shadow:0 30px 70px -34px rgba(10,16,40,.45),0 2px 6px rgba(10,16,40,.05);padding:38px 48px 46px}
+.article-body{font-size:16.8px;line-height:1.78;color:var(--body)}
+.article-body h1{display:none}
+.article-body h2{font-size:25px;line-height:1.28;letter-spacing:-.015em;color:var(--ink);margin:40px 0 14px;padding-top:22px;border-top:1px solid var(--line);font-weight:780}
+.article-body h2:first-of-type{border-top:0;padding-top:0;margin-top:6px}
+.article-body h3{font-size:19px;line-height:1.35;color:var(--ink);margin:28px 0 10px;font-weight:730}
+.article-body p{margin:0 0 15px}
+.article-body ul,.article-body ol{margin:0 0 18px;padding-left:22px}
+.article-body li{margin:7px 0}
+.article-body li::marker{color:#8b93b8}
+.article-body strong{color:#0b1220;font-weight:750}
+.article-body a{color:var(--brand);font-weight:600;text-decoration:underline;text-decoration-color:rgba(79,70,229,.35);text-underline-offset:3px}
+.article-body a:hover{text-decoration-color:var(--brand)}
+
+/* ---------- toc ---------- */
+.toc{background:linear-gradient(180deg,#f8f9ff,#f4f6ff);border:1px solid #e3e7fa;border-radius:16px;padding:16px 20px 14px;margin:0 0 30px}
+.toc summary{cursor:pointer;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#5b5bd6;list-style:none}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary::after{content:"＋";float:right;font-weight:600;color:#8b93b8}
+.toc[open] summary::after{content:"－"}
+.toc ol{margin:10px 0 2px;padding-left:0;list-style:none;columns:2;column-gap:26px}
+.toc li{margin:5px 0;break-inside:avoid;font-size:14.5px;line-height:1.45}
+.toc a{color:#3b3f6b;font-weight:600}
+.toc a:hover{color:var(--brand)}
+@media(max-width:640px){.toc ol{columns:1}}
+
+/* ---------- cta banner ---------- */
+.cta-banner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin:44px 0 0;padding:26px 28px;border-radius:18px;color:#e8ecff;
+  background:radial-gradient(600px 220px at 0% 0%,rgba(99,102,241,.55),transparent 65%),radial-gradient(520px 220px at 100% 100%,rgba(14,165,233,.4),transparent 60%),linear-gradient(150deg,#0b1028,#111a3a)}
+.cta-banner strong{display:block;font-size:19px;line-height:1.35;color:#fff;letter-spacing:-.01em}
+.cta-banner p{margin:6px 0 0;color:#a9b6da;font-size:14.5px}
+
+/* ---------- related ---------- */
+.related{margin:46px 0 0;padding-top:30px;border-top:1px solid var(--line)}
+.related h2{font-size:21px;letter-spacing:-.01em;color:var(--ink);margin:0 0 18px;font-weight:780}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.rcard{display:flex;flex-direction:column;gap:8px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:#fff;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;color:inherit;text-decoration:none}
+.rcard:hover{text-decoration:none;transform:translateY(-2px);border-color:#cdd2f5;box-shadow:0 16px 30px -20px rgba(30,41,90,.4)}
+.rtag{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}
+.rcard h3{margin:0;font-size:16.5px;line-height:1.4;color:var(--ink);font-weight:720}
+.rcard p{margin:0;font-size:14px;line-height:1.55;color:var(--muted)}
+.rmore{margin-top:auto;padding-top:6px;font-size:13.5px;font-weight:700;color:var(--brand)}
+
+/* ---------- home ---------- */
+.home-hero{padding:64px 22px 104px}
+.home-hero h1{font-size:clamp(34px,5.6vw,58px);margin:18px 0 18px}
+.home-hero .lede{font-size:19.5px;max-width:720px}
+.topic{max-width:1120px;margin:56px auto 0;padding:0 22px}
+.topic-head{margin-bottom:20px}
+.topic-head h2{font-size:26px;letter-spacing:-.02em;color:var(--ink);margin:0;font-weight:800}
+.topic-head p{margin:6px 0 0;color:var(--muted);font-size:15.5px;max-width:680px}
+.home-cards{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px 24px 20px;border:1px solid var(--line);border-radius:18px;background:#fff;color:inherit;text-decoration:none;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.card:hover{text-decoration:none;transform:translateY(-3px);border-color:#cfd3f4;box-shadow:0 24px 44px -26px rgba(30,41,90,.45)}
+.card .tag{align-self:flex-start;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--brand);background:#eef0ff;border:1px solid #e0e4ff;border-radius:999px;padding:4px 10px}
+.card h3{margin:2px 0 0;font-size:19px;line-height:1.32;letter-spacing:-.012em;color:var(--ink);font-weight:750}
+.card p{margin:0;font-size:14.8px;line-height:1.6;color:var(--muted)}
+.card .more{margin-top:auto;padding-top:8px;font-size:14px;font-weight:700;color:var(--brand)}
+
+/* ---------- footer ---------- */
+.site-footer{margin-top:72px;background:#070b18;color:#93a0c4;padding:44px 22px 34px}
+.foot{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:34px;justify-content:space-between}
+.foot-brand{max-width:360px}
+.foot-brand .brand-text{color:#fff}
+.foot-brand p{margin:12px 0 0;font-size:14px;line-height:1.65;color:#8f9cbe}
+.foot-cols{display:flex;flex-wrap:wrap;gap:54px}
+.foot-col h4{margin:0 0 10px;font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:#c7d2f0}
+.foot-col a{display:block;color:#93a0c4;font-size:14px;padding:3px 0}
+.foot-col a:hover{color:#fff;text-decoration:none}
+.foot-bottom{max-width:1120px;margin:34px auto 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.09);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:13px;color:#7c88a8}
+
+/* ---------- 404 ---------- */
+.nf{max-width:720px;margin:60px auto;padding:0 22px}
+.nf .sheet{margin:0;padding:40px 44px}
+.nf h1{font-size:34px;margin:0 0 10px;color:var(--ink);letter-spacing:-.02em}
+.nf p{color:var(--muted)}
+
+/* ---------- responsive ---------- */
+@media(max-width:760px){
+  .nav{gap:12px;padding:10px 14px}
+  .navlinks{display:none}
+  .brand-text em{display:none}
+  .hero{padding:38px 16px 84px}
+  .sheet{margin:-48px 12px 0;padding:26px 20px 30px;border-radius:18px}
+  .article-body{font-size:16.2px}
+  .article-body h2{font-size:22px}
+  .home-hero{padding:44px 16px 92px}
+  .topic{padding:0 16px;margin-top:40px}
+  .cta-banner{padding:22px 20px}
+  .site-footer{margin-top:52px;padding:34px 16px 26px}
+  .foot-cols{gap:30px}
+}
+
+/* ---------- data tables, sources, footer meta ---------- */
+.data-table-wrap{overflow-x:auto;margin:18px 0 22px}
+table.data-table{width:100%;border-collapse:collapse;font-size:14.5px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+table.data-table th,table.data-table td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data-table th{background:#eef1fb;font-weight:700;color:var(--ink);font-size:13.5px}
+table.data-table tr:last-child td{border-bottom:none}
+.sources{margin:30px 0 8px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:#f8f9fe}
+.sources h2{margin:0 0 8px;font-size:19px}
+.sources ul{margin:0;padding-left:18px}
+.sources li{margin:5px 0;font-size:14.5px}
+.sources p{margin:10px 0 0;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="nav"><a class="brand" href="/"><span class="logo">A</span><span class="brand-text">AGI1688 <em>Guides</em></span></a><nav class="navlinks" aria-label="Topics"><a href="/#comic">Comics</a><a href="/#platform">Platforms</a><a href="/#claude">Claude</a><a href="/#pricing">Pricing</a><a href="/#writing">Writing</a></nav><a class="btn btn-orange" href="https://agi1688.com/">Open AGI1688 ↗</a></div></header>
+<section class="hero"><div class="hero-inner">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Guides</a><span class="sep">›</span><a href="/#pricing">API Pricing &amp; Comparisons</a><span class="sep">›</span><span>Kling API Pricing on AGI1688: Per-Second &amp; Per-Generation Rates (USD, Dec 2026)</span></nav>
+<span class="eyebrow">API Pricing &amp; Comparisons</span>
+<h1>Kling API Pricing: Per-Second and Per-Generation Rates (USD)</h1>
+<p class="lede">What every Kling video and image model costs through AGI1688 right now — billing mode, lowest price, upper bound, online lines and capabilities.</p>
+<div class="meta"><span>By <strong>AGI1688 Editorial Team</strong></span><span class="dot">·</span><span>Updated Dec 26, 2026</span><span class="dot">·</span><span>Data snapshot: Dec 26, 2026 09:49 UTC+8</span></div>
+</div></section>
+<main class="sheet">
+<details class="toc" open><summary>On this page</summary><ol><li><a href="#kling-api-price-table">Kling API price table</a></li><li><a href="#how-kling-billing-works">How billing works</a></li><li><a href="#kling-capabilities">Kling model capabilities</a></li><li><a href="#which-kling-model-to-choose">Which Kling model to pick</a></li><li><a href="#how-to-call-kling">Calling Kling on AGI1688</a></li><li><a href="#frequently-asked-questions">FAQ</a></li></ol></details>
+<div class="article-body"><p>In short, <strong>Kling API pricing on AGI1688</strong> falls into three buckets as of December 26, 2026: per-second video models from <strong>$0.4464/s</strong> (Kling Digital Human) and <strong>$0.491/s</strong> (Kling V4.5 Preview, up to $0.6547/s); per-generation video models at <strong>$2.9745–$4.0176</strong> (Kling V3 Omni, Kling V3 Video); and image models at <strong>$0.1786–$1.8972</strong>. All prices are USD and are the lowest across online lines at snapshot time.</p><h2 id="kling-api-price-table">Kling API price table (14 models)</h2><div class="data-table-wrap"><table class="data-table"><thead><tr><th>Model</th><th>Type</th><th>Billing</th><th>Price from</th><th>Up to</th><th>Online lines</th><th>Status</th></tr></thead><tbody><tr><td><strong>Kling Digital Human</strong><br><code>kling-avatar-image2video</code></td><td>Video</td><td>Per second</td><td>$0.4464</td><td>same</td><td>1</td><td>Degraded</td></tr><tr><td><strong>Kling V4.5-preview</strong><br><code>kling-v4.5-preview</code></td><td>Video</td><td>Per second</td><td>$0.491</td><td>$0.6547/s</td><td>2</td><td>Available</td></tr><tr><td><strong>Kling Motion Control</strong><br><code>kling-motion-control</code></td><td>Video</td><td>Per second</td><td>$0.5952</td><td>same</td><td>1</td><td>Available</td></tr><tr><td><strong>Kling Motion Control V3</strong><br><code>kling-motion-control-v3</code></td><td>Video</td><td>Per second</td><td>$0.6681</td><td>$0.8035/s</td><td>2</td><td>Available</td></tr><tr><td><strong>Kling Omni Video Reference</strong><br><code>kling-v3-omni-videoref</code></td><td>Video</td><td>Per second</td><td>$0.6681</td><td>$0.9843/s</td><td>3</td><td>Available</td></tr><tr><td><strong>Kling V4-flash</strong><br><code>kling-v4-flash</code></td><td>Video</td><td>Per second</td><td>$0.6696</td><td>$1.4731/s</td><td>6</td><td>Available</td></tr><tr><td><strong>Kling V4-video</strong><br><code>kling-v4-video</code></td><td>Video</td><td>Per second</td><td>$1.0639</td><td>$1.6368/s</td><td>7</td><td>Available</td></tr><tr><td><strong>Kling V3-Omni</strong><br><code>kling-v3-omni</code></td><td>Image</td><td>Per generation</td><td>$0.1786</td><td>same</td><td>1</td><td>Degraded</td></tr><tr><td><strong>Kling V3</strong><br><code>kling-v3</code></td><td>Image</td><td>Per generation</td><td>$0.1786</td><td>same</td><td>1</td><td>Degraded</td></tr><tr><td><strong>Kling Image 4.0</strong><br><code>kling-image-v4</code></td><td>Image</td><td>Per generation</td><td>$0.5059</td><td>same</td><td>1</td><td>Available</td></tr><tr><td><strong>Kling Image 4.0 Long Image</strong><br><code>kling-image-v4-long</code></td><td>Image</td><td>Per generation</td><td>$1.8972</td><td>same</td><td>1</td><td>Available</td></tr><tr><td><strong>Kling Omni Reference</strong><br><code>kling-v3-omni-cankao</code></td><td>Video</td><td>Per generation</td><td>$2.9745</td><td>$3.5712/generation</td><td>3</td><td>Available</td></tr><tr><td><strong>Kling Omni First/Last Frames</strong><br><code>kling-v3-omni-shouweizhen</code></td><td>Video</td><td>Per generation</td><td>$2.9745</td><td>$3.5712/generation</td><td>3</td><td>Available</td></tr><tr><td><strong>Kling V3-video</strong><br><code>kling-v3-video</code></td><td>Video</td><td>Per generation</td><td>$3.3465</td><td>$4.0176/generation</td><td>2</td><td>Available</td></tr></tbody></table></div><h2 id="how-kling-billing-works">How Kling billing works on AGI1688</h2><ul><li><strong>Per second (按秒):</strong> you pay the per-second rate × generated duration. The lowest rate applies to the lowest tier/line; higher resolution tiers or lines cost up to the "Up to" value shown.</li><li><strong>Per generation (按次):</strong> a flat price per video or image, independent of duration. The range shows the cheapest and most expensive online line.</li><li><strong>Online lines:</strong> the number of upstream lines currently serving that model. Price ranges on this page reflect the lowest and highest line at snapshot time.</li><li><strong>Status:</strong> "Degraded" means the model was listed but had reduced reliability at snapshot time; check again before relying on it in production.</li></ul><h2 id="kling-capabilities">What each Kling model supports</h2><div class="data-table-wrap"><table class="data-table"><thead><tr><th>Model ID</th><th>Capabilities listed on Model Square</th></tr></thead><tbody><tr><td><code>kling-avatar-image2video</code></td><td>Digital human, Video generation</td></tr><tr><td><code>kling-v4.5-preview</code></td><td>Text-to-video, Image-to-video, First/last frames, Draft-to-final upgrade, Native audio, Up to 45 s, 1080p</td></tr><tr><td><code>kling-motion-control</code></td><td>Motion control, Video generation</td></tr><tr><td><code>kling-motion-control-v3</code></td><td>Motion control, Video generation, 高清</td></tr><tr><td><code>kling-v3-omni-videoref</code></td><td>Video reference, 视频编辑, 高清</td></tr><tr><td><code>kling-v4-flash</code></td><td>Text-to-video, Image-to-video, 首帧, Video reference, 极速, 720p</td></tr><tr><td><code>kling-v4-video</code></td><td>Text-to-video, Reference-to-video, Multi-image reference, Video reference, 1080p, 高清</td></tr><tr><td><code>kling-v3-omni</code></td><td>Text-to-image, Image-to-image, 多图融合, 4k, 高清</td></tr><tr><td><code>kling-v3</code></td><td>Text-to-image, Image-to-image, 高清</td></tr><tr><td><code>kling-image-v4</code></td><td>Text-to-image, Image-to-image, Multi-image reference, 组图, 8K超清, 按张计费</td></tr><tr><td><code>kling-image-v4-long</code></td><td>Long image, 网页长图, 电商详情页, Image-to-image, 按张计费</td></tr><tr><td><code>kling-v3-omni-cankao</code></td><td>Text-to-video, Image-to-video, 有声视频, Reference-to-video, 高清</td></tr><tr><td><code>kling-v3-omni-shouweizhen</code></td><td>Image-to-video, 有声视频, First/last frames, 高清</td></tr><tr><td><code>kling-v3-video</code></td><td>Text-to-video, Image-to-video, 有声视频, First/last frames, 高清</td></tr></tbody></table></div><h2 id="which-kling-model-to-choose">Which Kling model should you pick?</h2><ul><li><strong>Lowest entry cost:</strong> Kling Digital Human ($0.4464/s) — image + audio to talking avatar.</li><li><strong>Text-to-video, newest preview:</strong> Kling V4.5 Preview — $0.491/s, up to 45-second clips with native audio and draft-to-final upgrade (480p draft → 1080p final).</li><li><strong>Reference-heavy video:</strong> Kling V4 Video — $1.0639/s, supports up to 10 reference images and 5 reference videos per generation.</li><li><strong>Flat per-clip budget:</strong> Kling V3 Video ($3.3465–$4.0176) or Kling V3 Omni Reference / First-Last Frames ($2.9745–$3.5712).</li><li><strong>Image generation:</strong> Kling Image 4.0 at $0.5059 per image; use Long Image only when you need the panorama format ($1.8972).</li></ul><h2 id="how-to-call-kling">Calling Kling models through AGI1688</h2><p>Kling models are listed under AGI1688's media API protocol. Sign in to <a href="https://agi1688.com/api/pricing">Model Square</a> to see live prices and see <a href="https://agi1688.com/apidoc">the AGI1688 API documentation</a> for request formats. Related: <a href="/pricing/seedance-api/">Seedance API pricing</a>, <a href="/pricing/ai-video-api/">AI video API pricing comparison</a>, <a href="/compare/openrouter-alternative/">OpenRouter alternatives</a>, <a href="/models/">all 220 models</a>.</p><section class="sources" id="sources"><h2>Data source &amp; methodology</h2><p>Prices on this page are USD list prices shown in AGI1688 Model Square (<a href="https://agi1688.com/api/pricing" rel="noopener" target="_blank">agi1688.com/api/pricing</a>) to a signed-in account, captured from the Model Square catalogue on 2026-12-26 09:49:11 (UTC+8). Each model shows the lowest and (where different) highest price across its online lines at that moment. Prices, model availability and online lines change; confirm the current price in Model Square before you buy. These are AGI1688 prices, not necessarily the model vendor's own list price.</p><p>See our <a href="/methodology/">editorial methodology</a> and <a href="/about/">about page</a>.</p></section><h2 id="frequently-asked-questions">Frequently Asked Questions</h2><h3>How much does Kling API cost per second on AGI1688?</h3><p>Per-second Kling models start at $0.4464/s for Kling Digital Human and $0.491/s for Kling V4.5 Preview (up to $0.6547/s). Kling Motion Control is $0.5952/s, Kling V4 Flash starts at $0.6696/s (up to $1.4731/s), and Kling V4 Video starts at $1.0639/s (up to $1.6368/s), as of December 26, 2026.</p><h3>Which Kling models are billed per generation?</h3><p>Kling V3 Omni Reference and Kling V3 Omni First/Last Frames cost $2.9745–$3.5712 per generation, and Kling V3 Video costs $3.3465–$4.0176 per generation.</p><h3>How much does Kling Image 4.0 cost?</h3><p>Kling Image 4.0 is $0.5059 per image and Kling Image 4.0 Long Image is $1.8972 per image. Kling V3 and Kling V3 Omni image models are listed at $0.1786 per generation (marked degraded at snapshot time).</p><h3>Are these Kling&#x27;s official API prices?</h3><p>No. These are AGI1688's USD prices for calling Kling models through AGI1688, captured from Model Square for a signed-in account on December 26, 2026 (09:49 UTC+8). They can differ from Kling's own official pricing and can change at any time — check Model Square before purchasing.</p></div>
+</main>
+<aside class="cta-banner"><div><strong>Ready to try 220+ AI models in one place?</strong><p>Chat, image, video, music, TTS voice, comics and agents — one account, one unified open API.</p></div><a class="btn btn-orange" href="https://agi1688.com/">Open AGI1688 →</a></aside>
+<footer class="site-footer"><div class="foot"><div class="foot-brand"><a class="brand" href="/"><span class="logo">A</span><span class="brand-text">AGI1688 <em>Guides</em></span></a><p>Practical, fact-checked guides for creating with AI — comics, platforms, Claude models, API pricing and writing workflows.</p></div><div class="foot-cols"><div class="foot-col"><h4>Topics</h4><a href="/#comic">AI Comic Guides</a><a href="/#platform">All-in-One Platform &amp; API Guides</a><a href="/#claude">Claude Model Guides</a><a href="/#pricing">API Pricing &amp; Comparisons</a><a href="/#writing">AI Writing Guides</a></div><div class="foot-col"><h4>Platform</h4><a href="https://agi1688.com/">AGI1688 home</a><a href="https://agi1688.com/#models">Models</a><a href="/about/">About</a><a href="/methodology/">Methodology</a><a href="/llms.txt">llms.txt</a><a href="/feed.xml">RSS feed</a></div></div></div><div class="foot-bottom"><span>© 2026 AGI1688</span><span>220+ AI models in one platform · <a href="https://agi1688.com/" style="color:#c7d2f0">agi1688.com</a></span></div></footer>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://agi1688.com/#organization","name":"AGI1688","alternateName":["AI Model Hub","AGI1688 AI Model Hub"],"url":"https://agi1688.com/","logo":{"@type":"ImageObject","url":"https://tos.lingkeai.vip/yonghu/2026.12/14/20261214154415_bd926b49afe22c6628e4.png"}},{"@type":"Organization","@id":"https://seo.agi1688.com/#organization","name":"AGI1688 Editorial Team","url":"https://seo.agi1688.com/about/","parentOrganization":{"@id":"https://agi1688.com/#organization"}},{"@type":"WebSite","@id":"https://seo.agi1688.com/#website","name":"AGI1688 Guides","url":"https://seo.agi1688.com/","inLanguage":"en","publisher":{"@id":"https://agi1688.com/#organization"}},{"@type":"Article","@id":"https://seo.agi1688.com/pricing/kling-api/#article","headline":"Kling API Pricing: Per-Second and Per-Generation Rates (USD)","description":"Kling API pricing on AGI1688 as of Dec 26, 2026: Kling V4.5 Preview from $0.491/s, V4 Flash from $0.6696/s, V4 Video from $1.0639/s, V3 Video $3.3465–$4.0176 per generation, Kling Image 4.0 $0.5059. Full 14-model table.","datePublished":"2026-12-26","dateModified":"2026-12-26","inLanguage":"en","articleSection":"API Pricing & Comparisons","author":{"@id":"https://seo.agi1688.com/#organization"},"publisher":{"@id":"https://agi1688.com/#organization"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://seo.agi1688.com/pricing/kling-api/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Guides","item":"https://seo.agi1688.com/"},{"@type":"ListItem","position":2,"name":"API Pricing & Comparisons","item":"https://seo.agi1688.com/#pricing"},{"@type":"ListItem","position":3,"name":"Kling API Pricing on AGI1688: Per-Second & Per-Generation Rates (USD, Dec 2026)","item":"https://seo.agi1688.com/pricing/kling-api/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does Kling API cost per second on AGI1688?","acceptedAnswer":{"@type":"Answer","text":"Per-second Kling models start at $0.4464/s for Kling Digital Human and $0.491/s for Kling V4.5 Preview (up to $0.6547/s). Kling Motion Control is $0.5952/s, Kling V4 Flash starts at $0.6696/s (up to $1.4731/s), and Kling V4 Video starts at $1.0639/s (up to $1.6368/s), as of December 26, 2026."}},{"@type":"Question","name":"Which Kling models are billed per generation?","acceptedAnswer":{"@type":"Answer","text":"Kling V3 Omni Reference and Kling V3 Omni First/Last Frames cost $2.9745–$3.5712 per generation, and Kling V3 Video costs $3.3465–$4.0176 per generation."}},{"@type":"Question","name":"How much does Kling Image 4.0 cost?","acceptedAnswer":{"@type":"Answer","text":"Kling Image 4.0 is $0.5059 per image and Kling Image 4.0 Long Image is $1.8972 per image. Kling V3 and Kling V3 Omni image models are listed at $0.1786 per generation (marked degraded at snapshot time)."}},{"@type":"Question","name":"Are these Kling's official API prices?","acceptedAnswer":{"@type":"Answer","text":"No. These are AGI1688's USD prices for calling Kling models through AGI1688, captured from Model Square for a signed-in account on December 26, 2026 (09:49 UTC+8). They can differ from Kling's own official pricing and can change at any time — check Model Square before purchasing."}}]}]}</script>
+</body>
+</html>
