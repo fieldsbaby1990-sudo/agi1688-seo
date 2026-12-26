@@ -7,6 +7,20 @@
 - [About AGI1688 Guides](https://seo.agi1688.com/about/): who publishes this site, disclosure and contact
 - [Editorial methodology](https://seo.agi1688.com/methodology/): how sources, prices and updates are verified
 
+## LLM API Pricing
+
+- [LLM API Pricing Comparison](https://seo.agi1688.com/pricing/llm-api/): 87 chat models with input/output prices per 1M tokens (USD, Dec 26, 2026 snapshot)
+- [Claude API Pricing](https://seo.agi1688.com/pricing/claude-api/): all 14 Claude chat models — Haiku, Sonnet, Opus and Fable per 1M tokens
+- [Gemini API Pricing](https://seo.agi1688.com/pricing/gemini-api/): all 13 Gemini chat models — Flash, Flash-Lite, Pro, Helium, Carbon, Neon, Hydrogen
+- [DeepSeek API Pricing](https://seo.agi1688.com/pricing/deepseek-api/): V4.1 Flash, V4 Flash, Flash Vision and Pro variants per 1M tokens
+- [Qwen API Pricing](https://seo.agi1688.com/pricing/qwen-api/): all 10 Qwen chat models — Flash, Plus and Max per 1M tokens
+
+## Image API Pricing
+
+- [AI Image API Pricing Comparison](https://seo.agi1688.com/pricing/ai-image-api/): 27 image models — per-image and per-token prices, vendor summary
+- [GPT Image API Pricing](https://seo.agi1688.com/pricing/gpt-image-api/): GPT Image 2, 2.5 and 2.6 — per-image tiers and Official Channel token billing
+- [Nano Banana API Pricing](https://seo.agi1688.com/pricing/nano-banana-api/): Nano Banana 2, 2.1, 3 and Pro — per-image and token prices
+
 ## API Pricing & Comparisons
 
 - [Kling API Pricing on AGI1688](https://seo.agi1688.com/pricing/kling-api/): Kling per-second, per-generation and image prices in USD (Dec 26, 2026 snapshot)
